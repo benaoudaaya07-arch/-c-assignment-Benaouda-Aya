@@ -9,7 +9,7 @@ void checkWinner(int userChoice,int computerchoice);
 
 int main(){
 
-    //ROCK PAPER SCISSORS
+    //ROCK PAPER SCISSORS game 
 
     srand(time(NULL));
 
@@ -91,3 +91,4 @@ void checkWinner(int userChoice,int computerChoice){
 
 
 }
+
